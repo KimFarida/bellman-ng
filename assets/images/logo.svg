@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="The Bellman NG">
+  <!-- Bell icon -->
+  <g fill="#c1121f">
+    <path d="M20 8a2 2 0 0 1 4 0c5.523 1.118 8 5.373 8 10v6l3 4H9l3-4v-6c0-4.627 2.477-8.882 8-10Z"/>
+    <ellipse cx="22" cy="34" rx="3" ry="1.5"/>
+    <rect x="20" y="34" width="4" height="3" rx="2"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="38" y="32" font-family="'Playfair Display', Georgia, serif" font-size="22" font-weight="700" fill="#0d1b2a" letter-spacing="-0.5">The Bellman</text>
+  <!-- NG badge -->
+  <rect x="175" y="18" width="38" height="18" rx="2" fill="#0d1b2a"/>
+  <text x="179" y="31" font-family="'Inter', Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" letter-spacing="1">NG</text>
+</svg>

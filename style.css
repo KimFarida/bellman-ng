@@ -1,0 +1,18 @@
+/*
+Theme Name:  Bellman NG
+Theme URI:   https://github.com/kimfarida/bellman-ng-theme
+Author:      The Bellman NG Team
+Author URI:  https://bellman.ng
+Description: A premium broadsheet WordPress theme for The Bellman NG — a fictitious Nigerian news company. Inspired by the visual language of Bloomberg and The Atlantic.
+Version:     1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 8.0
+License:     GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bellman-ng
+Tags:        news, blog, custom-menu, featured-images, sticky-post, threaded-comments, translation-ready
+*/
+
+/* All theme styles are loaded via wp_enqueue_style in inc/enqueue.php */
+/* This file intentionally contains only the theme header above */

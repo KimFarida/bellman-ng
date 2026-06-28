@@ -1,0 +1,207 @@
+/* Mobile-first: base styles target small screens.
+   These breakpoints add layout for progressively larger viewports. */
+
+/* ── Tablet: 768px+ ───────────────────────────────────── */
+@media (max-width: 1024px) {
+  .layout-with-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .section-strip__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .section-strip__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .homepage-main {
+    grid-template-columns: 1fr;
+  }
+
+  .article-grid--3col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ── Mobile: 768px and below ──────────────────────────── */
+@media (max-width: 768px) {
+  :root {
+    --container-padding: var(--space-4);
+  }
+
+  /* Nav: inline menu is hidden, MENU drawer handles navigation (header.css) */
+
+  /* Article header */
+  .article-header__title {
+    font-size: var(--text-3xl);
+  }
+
+  .article-header__deck {
+    font-size: var(--text-lg);
+  }
+
+  .share-buttons {
+    margin-left: 0;
+    width: 100%;
+    margin-top: var(--space-3);
+  }
+
+  /* Hero card */
+  .featured-card__title {
+    font-size: var(--text-3xl);
+    letter-spacing: -0.02em;
+  }
+
+  .featured-card__deck {
+    display: none;
+  }
+
+  .featured-card__body {
+    padding: var(--space-6) var(--space-5) var(--space-5);
+  }
+
+  /* Grids: single column */
+  .article-grid--3col,
+  .article-grid--2col,
+  .secondary-features {
+    grid-template-columns: 1fr;
+  }
+
+  /* Author banner */
+  .author-banner__inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .author-banner__bio {
+    max-width: 100%;
+  }
+
+  .author-social {
+    justify-content: center;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Ad slots: leaderboard scales */
+  .ad-slot--leaderboard {
+    height: 60px;
+  }
+
+  /* Newsletter block */
+  .newsletter-block {
+    padding: var(--space-8) var(--space-6);
+  }
+
+  /* Live blog */
+  .live-blog-entry {
+    grid-template-columns: 60px 1fr;
+    gap: var(--space-4);
+  }
+
+  .live-blog-entry::before {
+    left: 52px;
+  }
+
+  .live-blog-entry__dot {
+    left: 48px;
+  }
+
+  /* Sticky bar */
+  .sticky-article-bar__share {
+    display: none;
+  }
+
+  /* Category banner */
+  .category-banner__name {
+    font-size: var(--text-3xl);
+  }
+
+  /* Horizontal card */
+  .card--horizontal {
+    flex-direction: column;
+  }
+
+  .card--horizontal .card__image-link {
+    width: 100%;
+    height: 200px;
+  }
+}
+
+/* ── Small mobile: 480px and below ───────────────────── */
+@media (max-width: 480px) {
+  .article-header__title {
+    font-size: var(--text-2xl);
+  }
+
+  h1 { font-size: var(--text-3xl); }
+  h2 { font-size: var(--text-2xl); }
+  h3 { font-size: var(--text-xl); }
+
+  .featured-card__title {
+    font-size: var(--text-xl);
+  }
+
+  .section-strip__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .breaking-ticker {
+    font-size: 10px;
+  }
+
+  .breaking-ticker__label {
+    padding: 0 var(--space-4);
+  }
+}
+
+/* ── Wide desktop: 1280px+ ────────────────────────────── */
+@media (min-width: 1280px) {
+  :root {
+    --container-max: 1240px;
+  }
+}
+
+/* ── Print styles ─────────────────────────────────────── */
+@media print {
+  .site-header,
+  .site-footer,
+  .breaking-ticker,
+  .ad-slot,
+  .share-buttons,
+  .related-articles,
+  .comments-section,
+  #reading-progress {
+    display: none !important;
+  }
+
+  .article-body {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  a::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.8em;
+    color: #666;
+  }
+}

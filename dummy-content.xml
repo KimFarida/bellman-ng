@@ -1,0 +1,875 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Bellman NG — WordPress Dummy Content (WXR 1.2) -->
+<!-- Import via: WP Admin → Tools → Import → WordPress → Upload this file -->
+<!-- Check "Download and import file attachments" to pull in featured images -->
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+  <title>The Bellman NG</title>
+  <link>http://bellman-ng.local</link>
+  <description>Breaking stories. Building understanding.</description>
+  <pubDate>Fri, 27 Jun 2026 09:00:00 +0000</pubDate>
+  <language>en-US</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>http://bellman-ng.local</wp:base_site_url>
+  <wp:base_blog_url>http://bellman-ng.local</wp:base_blog_url>
+
+  <!-- ═══════════════════════════════════════════════
+       AUTHORS
+  ═══════════════════════════════════════════════ -->
+  <wp:author>
+    <wp:author_id>2</wp:author_id>
+    <wp:author_login><![CDATA[adaeze.okonkwo]]></wp:author_login>
+    <wp:author_email><![CDATA[adaeze@bellman.ng]]></wp:author_email>
+    <wp:author_display_name><![CDATA[Adaeze Okonkwo]]></wp:author_display_name>
+    <wp:author_first_name><![CDATA[Adaeze]]></wp:author_first_name>
+    <wp:author_last_name><![CDATA[Okonkwo]]></wp:author_last_name>
+  </wp:author>
+
+  <wp:author>
+    <wp:author_id>3</wp:author_id>
+    <wp:author_login><![CDATA[emeka.eze]]></wp:author_login>
+    <wp:author_email><![CDATA[emeka@bellman.ng]]></wp:author_email>
+    <wp:author_display_name><![CDATA[Emeka Eze]]></wp:author_display_name>
+    <wp:author_first_name><![CDATA[Emeka]]></wp:author_first_name>
+    <wp:author_last_name><![CDATA[Eze]]></wp:author_last_name>
+  </wp:author>
+
+  <wp:author>
+    <wp:author_id>4</wp:author_id>
+    <wp:author_login><![CDATA[fatima.alhassan]]></wp:author_login>
+    <wp:author_email><![CDATA[fatima@bellman.ng]]></wp:author_email>
+    <wp:author_display_name><![CDATA[Fatima Al-Hassan]]></wp:author_display_name>
+    <wp:author_first_name><![CDATA[Fatima]]></wp:author_first_name>
+    <wp:author_last_name><![CDATA[Al-Hassan]]></wp:author_last_name>
+  </wp:author>
+
+  <!-- ═══════════════════════════════════════════════
+       CATEGORIES
+  ═══════════════════════════════════════════════ -->
+  <wp:category>
+    <wp:term_id>1</wp:term_id>
+    <wp:category_nicename><![CDATA[politics]]></wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Politics]]></wp:cat_name>
+    <wp:category_description><![CDATA[Coverage of Nigerian and African politics, governance, and policy decisions shaping the continent.]]></wp:category_description>
+  </wp:category>
+
+  <wp:category>
+    <wp:term_id>2</wp:term_id>
+    <wp:category_nicename><![CDATA[business]]></wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Business]]></wp:cat_name>
+    <wp:category_description><![CDATA[Markets, economics, corporate news, and the forces driving Nigeria's economy.]]></wp:category_description>
+  </wp:category>
+
+  <wp:category>
+    <wp:term_id>3</wp:term_id>
+    <wp:category_nicename><![CDATA[world]]></wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[World]]></wp:cat_name>
+    <wp:category_description><![CDATA[International news and its implications for Nigeria and the African continent.]]></wp:category_description>
+  </wp:category>
+
+  <wp:category>
+    <wp:term_id>4</wp:term_id>
+    <wp:category_nicename><![CDATA[tech]]></wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Tech]]></wp:cat_name>
+    <wp:category_description><![CDATA[Technology, startups, innovation, and the digital economy in Africa.]]></wp:category_description>
+  </wp:category>
+
+  <wp:category>
+    <wp:term_id>5</wp:term_id>
+    <wp:category_nicename><![CDATA[sports]]></wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Sports]]></wp:cat_name>
+    <wp:category_description><![CDATA[Football, athletics, and all sports news from Nigeria and beyond.]]></wp:category_description>
+  </wp:category>
+
+  <wp:category>
+    <wp:term_id>6</wp:term_id>
+    <wp:category_nicename><![CDATA[culture]]></wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Culture]]></wp:cat_name>
+    <wp:category_description><![CDATA[Art, music, film, literature, and the cultural forces defining contemporary Nigeria.]]></wp:category_description>
+  </wp:category>
+
+  <!-- ═══════════════════════════════════════════════
+       TAGS
+  ═══════════════════════════════════════════════ -->
+  <wp:tag><wp:term_id>10</wp:term_id><wp:tag_slug><![CDATA[nigeria]]></wp:tag_slug><wp:tag_name><![CDATA[Nigeria]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>11</wp:term_id><wp:tag_slug><![CDATA[lagos]]></wp:tag_slug><wp:tag_name><![CDATA[Lagos]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>12</wp:term_id><wp:tag_slug><![CDATA[abuja]]></wp:tag_slug><wp:tag_name><![CDATA[Abuja]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>13</wp:term_id><wp:tag_slug><![CDATA[economy]]></wp:tag_slug><wp:tag_name><![CDATA[Economy]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>14</wp:term_id><wp:tag_slug><![CDATA[elections]]></wp:tag_slug><wp:tag_name><![CDATA[Elections]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>15</wp:term_id><wp:tag_slug><![CDATA[fintech]]></wp:tag_slug><wp:tag_name><![CDATA[Fintech]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>16</wp:term_id><wp:tag_slug><![CDATA[super-eagles]]></wp:tag_slug><wp:tag_name><![CDATA[Super Eagles]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>17</wp:term_id><wp:tag_slug><![CDATA[afrobeats]]></wp:tag_slug><wp:tag_name><![CDATA[Afrobeats]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>18</wp:term_id><wp:tag_slug><![CDATA[climate]]></wp:tag_slug><wp:tag_name><![CDATA[Climate]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:term_id>19</wp:term_id><wp:tag_slug><![CDATA[startups]]></wp:tag_slug><wp:tag_name><![CDATA[Startups]]></wp:tag_name></wp:tag>
+
+  <!-- ═══════════════════════════════════════════════
+       FEATURED IMAGE ATTACHMENTS
+  ═══════════════════════════════════════════════ -->
+
+  <item>
+    <title>bellman-img-politics-1</title>
+    <wp:post_id>200</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-politics-1]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-01 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-01 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-business-1</title>
+    <wp:post_id>201</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-business-1]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-02 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-02 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-world-1</title>
+    <wp:post_id>202</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1526470498-9ae73c665de8?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-world-1]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-03 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-03 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-tech-1</title>
+    <wp:post_id>203</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-tech-1]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-04 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-04 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-sports-1</title>
+    <wp:post_id>204</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1508098682722-e99c643e7f0b?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-sports-1]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-05 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-05 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-culture-1</title>
+    <wp:post_id>205</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-culture-1]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-06 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-06 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-politics-2</title>
+    <wp:post_id>206</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-politics-2]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-10 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-10 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-business-2</title>
+    <wp:post_id>207</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-business-2]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-12 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-12 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-tech-2</title>
+    <wp:post_id>208</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1616499370260-485b3e5ed653?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-tech-2]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-14 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-14 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-world-2</title>
+    <wp:post_id>209</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-world-2]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-16 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-16 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-sports-2</title>
+    <wp:post_id>210</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1551958219-acbc595d9c39?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-sports-2]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-18 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-18 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+  </item>
+
+  <item>
+    <title>bellman-img-culture-2</title>
+    <wp:post_id>211</wp:post_id>
+    <wp:post_type><![CDATA[attachment]]></wp:post_type>
+    <wp:status><![CDATA[inherit]]></wp:status>
+    <wp:attachment_url><![CDATA[https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=1440&q=80]]></wp:attachment_url>
+    <wp:post_name><![CDATA[bellman-img-culture-2]]></wp:post_name>
+    <wp:post_date><![CDATA[2026-06-20 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-20 08:00:00]]></wp:post_date_gmt>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 1 — Politics (Breaking)
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Senate Passes Landmark Electoral Reform Bill After Three-Year Deadlock</title>
+    <link>http://bellman-ng.local/senate-passes-electoral-reform-bill/</link>
+    <pubDate>Fri, 27 Jun 2026 07:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+    <category domain="category" nicename="politics"><![CDATA[Politics]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <category domain="post_tag" nicename="elections"><![CDATA[Elections]]></category>
+    <category domain="post_tag" nicename="abuja"><![CDATA[Abuja]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=100</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[Nigeria's Senate has voted 87 to 32 to pass a sweeping electoral reform bill that introduces biometric voter verification at all polling units, a measure that supporters say will end decades of ballot manipulation. The bill now heads to the President for assent.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>Nigeria's Senate voted 87 to 32 on Thursday to pass the Electoral Amendment Act 2026, the most significant overhaul of the country's election laws in a generation. The bill, which had stalled in committee for three years amid intense lobbying from incumbent politicians, introduces mandatory biometric voter verification at all 176,000 polling units and tightens restrictions on campaign financing.</p>
+
+<p>The passage came after an unexpected cross-party coalition broke a weeks-long filibuster, with twelve senators from the ruling party joining the opposition to force a vote. Senate President Yakubu Dogara called the bill "a turning point in Nigeria's democratic journey," though critics on both sides remained sceptical that the Independent National Electoral Commission (INEC) had the logistical capacity to implement the changes before the 2027 general elections.</p>
+
+<blockquote><p>"This is not simply a technical amendment. It is a statement that this chamber refuses to be complicit in the theft of the people's mandate any longer."</p><cite>— Senator Bola Adekunle, Oyo West</cite></blockquote>
+
+<p>The key provisions include a ban on same-day voter registration, a 72-hour result transmission requirement using the INEC Result Viewing Portal, and criminal penalties of up to ten years imprisonment for election officials found guilty of result alteration. A clause requiring political parties to conduct open primaries using electronic voting was removed in a last-minute compromise to secure the votes needed for passage.</p>
+
+<h2>Opposition to the Bill</h2>
+
+<p>Not all senators were convinced. Senator Abubakar Suleiman of Kano Central led a vocal minority bloc that argued the bill placed undue financial burdens on INEC, citing an implementation cost estimate of ₦380 billion over two election cycles. "We are legislating aspirations, not realities," he told the chamber during the final debate.</p>
+
+<p>Civil society groups that had campaigned for stronger provisions expressed mixed reactions. The Electoral Institute of Nigeria welcomed the biometric provisions but lamented the removal of the open primaries clause, arguing that internal party democracy remained the most exploited loophole in Nigerian elections.</p>
+
+<h2>What Happens Next</h2>
+
+<p>The bill now proceeds to the House of Representatives for concurrence, where observers expect it to pass with minor amendments before reaching President's desk. The presidency has not issued a formal position, though two ministers briefed on the legislation told The Bellman NG the executive would "study the bill carefully" before deciding on assent.</p>
+
+<p>INEC Chairman Professor Mahmood Yakubu issued a statement acknowledging the passage and promising a detailed implementation roadmap within 60 days. The commission currently has biometric verification hardware deployed at fewer than 40 percent of polling units nationwide.</p>
+    ]]></content:encoded>
+    <wp:post_id>100</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-27 07:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-27 07:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[senate-passes-electoral-reform-bill]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:is_sticky>1</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[The landmark legislation introduces biometric verification at all polling units and tightens campaign finance rules ahead of 2027 elections.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_breaking]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[200]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 2 — Business (Breaking)
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>CBN Raises Benchmark Interest Rate to 28.5% in Bid to Tame Inflation</title>
+    <link>http://bellman-ng.local/cbn-raises-interest-rate-28-percent/</link>
+    <pubDate>Thu, 26 Jun 2026 09:30:00 +0000</pubDate>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+    <category domain="category" nicename="business"><![CDATA[Business]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <category domain="post_tag" nicename="economy"><![CDATA[Economy]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=101</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[The Central Bank of Nigeria's Monetary Policy Committee voted six to three to raise the benchmark lending rate by 150 basis points to 28.5 percent, the highest level since the apex bank began publishing the rate in its current form in 2006.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>The Central Bank of Nigeria raised its benchmark interest rate by 150 basis points to 28.5 percent on Wednesday, as the Monetary Policy Committee signalled that bringing inflation below 20 percent remained its overriding priority even at the cost of slower economic growth.</p>
+
+<p>The decision, which came by a six-to-three vote, marks the seventh consecutive rate hike since the CBN embarked on its tightening cycle in 2024. Governor Yemi Cardoso, speaking at the post-meeting press conference, said the committee had weighed the risk of "entrenching inflationary expectations" against the drag on credit growth and concluded that price stability could not be deferred.</p>
+
+<blockquote><p>"The MPC is acutely aware of the hardship rising rates impose on households and small businesses. However, the alternative — allowing inflation to become embedded — would impose a far greater and longer-lasting cost on Nigerians."</p><cite>— CBN Governor Yemi Cardoso</cite></blockquote>
+
+<p>Headline inflation stood at 32.7 percent in May, down from a peak of 34.2 percent in February but still well above the CBN's medium-term target of between 6 and 9 percent. Food inflation, which disproportionately affects low-income households, remained stubbornly high at 36.1 percent, driven by insecurity in key farming regions and continued naira weakness against major currencies.</p>
+
+<h2>Market Reaction</h2>
+
+<p>Nigerian equities sold off sharply in early trading on the Lagos Stock Exchange, with the All-Share Index declining 1.8 percent before recovering some ground by midday. Banking stocks bore the brunt of the selloff, with investors pricing in tighter net interest margins as deposit costs rise alongside the benchmark rate.</p>
+
+<p>The naira strengthened briefly at the NAFEM window, trading at ₦1,547 per dollar in the hours following the announcement — a move analysts attributed more to sentiment than any fundamental shift in foreign exchange dynamics.</p>
+
+<h2>Business Community Pushes Back</h2>
+
+<p>The Manufacturers Association of Nigeria warned that another rate increase would force further factory closures and job cuts, arguing that most Nigerian businesses faced a borrowing cost crisis rather than a demand-driven inflation problem. "You cannot cure a supply-side disease with a demand-side medicine," said MAN Director-General Segun Ajayi-Kadir in a statement issued within hours of the announcement.</p>
+
+<p>The next MPC meeting is scheduled for August, where the committee is expected to assess whether its tightening measures are beginning to transmit meaningfully through the real economy.</p>
+    ]]></content:encoded>
+    <wp:post_id>101</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-26 09:30:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-26 09:30:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[cbn-raises-interest-rate-28-percent]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[The MPC's seventh consecutive rate hike pushes borrowing costs to their highest level in two decades, as the apex bank prioritises price stability over growth.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_breaking]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[201]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 3 — World
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>African Union Summit Agrees Landmark Free Trade Corridors Across Five Nations</title>
+    <link>http://bellman-ng.local/african-union-free-trade-corridors/</link>
+    <pubDate>Wed, 25 Jun 2026 11:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+    <category domain="category" nicename="world"><![CDATA[World]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=102</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[Heads of state gathered in Addis Ababa have agreed to establish three cross-border economic zones that will allow tariff-free movement of goods, people, and capital across Nigeria, Ghana, Côte d'Ivoire, Senegal, and Cameroon.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>African Union heads of state convening in Addis Ababa reached a breakthrough agreement on Tuesday, endorsing a framework to create three designated free-trade corridors across West and Central Africa. The corridors — the Lagos-Abidjan Coastal Corridor, the Abuja-Yaoundé Inland Corridor, and the Dakar-Bamako-Lagos Trans-Sahel Link — will allow tariff-free movement of goods, relaxed visa regimes for business travellers, and harmonised customs procedures across five participating nations.</p>
+
+<p>Nigerian President Bola Tinubu, who chaired the working group that produced the framework, called the agreement "the most consequential economic decision taken on this continent since the signing of the AfCFTA." The African Continental Free Trade Area, which Nigeria ratified in 2020 after initial hesitation, has struggled to gain traction in part because of bottlenecks at key border crossings.</p>
+
+<h2>What the Corridors Will Do</h2>
+
+<p>Under the framework, participating states will designate specific road and rail routes as corridor infrastructure and commit to processing commercial vehicles within four hours rather than the current average of three days at border crossings such as Seme-Kraké between Nigeria and Benin.</p>
+
+<p>A joint corridor secretariat will be established in Lagos with satellite offices in Abidjan and Yaoundé. The secretariat will have the authority to issue corridor operating licences to logistics companies and adjudicate disputes without reference to individual national customs agencies.</p>
+
+<blockquote><p>"We have talked about integration for sixty years. These corridors are the road, the literal road, that connects that conversation to commerce."</p><cite>— AU Commission Chairperson Moussa Faki Mahamat</cite></blockquote>
+
+<h2>Scepticism Remains</h2>
+
+<p>Trade economists welcomed the ambition but cautioned that corridor agreements have repeatedly failed to deliver in sub-Saharan Africa because of a disconnect between heads-of-state commitments and the day-to-day behaviour of customs officials and police operating on the ground. A 2025 World Bank study found that unofficial payments at Nigerian-Beninese border crossings added an average of 34 percent to the cost of perishable goods in transit.</p>
+
+<p>Implementation timelines have been set at 18 months for the coastal corridor and 36 months for the inland and trans-Sahel routes, with a joint monitoring mechanism reporting to AU heads of state at six-monthly intervals.</p>
+    ]]></content:encoded>
+    <wp:post_id>102</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-25 11:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-25 11:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[african-union-free-trade-corridors]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A new AU framework promises to cut border crossing times from three days to four hours along three designated trade routes, but economists urge caution about implementation.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[202]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 4 — Tech
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Lagos Fintech Paystack Rival Raises $120m to Expand Across 14 African Markets</title>
+    <link>http://bellman-ng.local/lagos-fintech-raises-120m-series-c/</link>
+    <pubDate>Tue, 24 Jun 2026 08:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+    <category domain="category" nicename="tech"><![CDATA[Tech]]></category>
+    <category domain="post_tag" nicename="lagos"><![CDATA[Lagos]]></category>
+    <category domain="post_tag" nicename="fintech"><![CDATA[Fintech]]></category>
+    <category domain="post_tag" nicename="startups"><![CDATA[Startups]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=103</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[Kora, the Lagos-based payments infrastructure company, has closed a $120 million Series C round led by Andreessen Horowitz, valuing the startup at $850 million and making it one of West Africa's most valuable private technology companies.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>Kora, the Lagos-based payments infrastructure startup, announced a $120 million Series C funding round on Monday, led by Andreessen Horowitz with participation from QED Investors, TLcom Capital, and the International Finance Corporation. The raise values the seven-year-old company at $850 million — just short of unicorn status — and positions it as a direct challenger to Flutterwave and Paystack in the business-to-business payments corridor across sub-Saharan Africa.</p>
+
+<p>Kora's platform allows merchants to accept payments in 47 African currencies and settle in either local currency or US dollars within 24 hours. The company processed $4.2 billion in payments in 2025, up 280 percent from the prior year, with the bulk of volume coming from Nigerian e-commerce merchants and diaspora remittance flows.</p>
+
+<h2>Expansion Plans</h2>
+
+<p>Chief Executive Dickson Nsofor said the new capital would fund regulatory licensing in Egypt, Kenya, South Africa, and eleven other African markets where Kora currently operates through banking partners rather than its own licence. "We want to be the infrastructure layer that African businesses never have to think about," he told The Bellman NG in an interview. "Right now, too much of a merchant's mental energy goes into payments problems. We want to make that invisible."</p>
+
+<p>The company plans to hire 400 engineers over the next 18 months and open offices in Cairo and Nairobi to supplement its Lagos headquarters. It currently employs 280 people, nearly all of them based in Nigeria.</p>
+
+<blockquote><p>"Nigeria produced the problem and Nigeria is producing the solution. The payments infrastructure that gets built here will serve the continent."</p><cite>— Dickson Nsofor, CEO, Kora</cite></blockquote>
+
+<h2>Competitive Landscape</h2>
+
+<p>The African fintech funding environment has cooled significantly since the peak years of 2021-2022, making Kora's raise notable. Several competitors have struggled: Chipper Cash reduced its workforce by 30 percent in 2024, and Flutterwave has yet to complete a planned IPO that was widely expected by 2025.</p>
+
+<p>Analysts at Stanbic IBTC said Kora's B2B focus and recurring revenue model — it charges a percentage of transaction value plus a monthly platform fee — made it more defensible than consumer-facing peers. "The infrastructure play is the durable play in African fintech," said analyst Tunde Adeagbo in a research note published Monday.</p>
+    ]]></content:encoded>
+    <wp:post_id>103</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-24 08:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-24 08:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[lagos-fintech-raises-120m-series-c]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Kora's $120m Series C from a16z values the payments company at $850m and funds a 14-country expansion — the largest African fintech raise in two years.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[203]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 5 — Sports
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Super Eagles Reach AFCON Final After Dramatic Penalty Shootout Against Senegal</title>
+    <link>http://bellman-ng.local/super-eagles-afcon-final-senegal/</link>
+    <pubDate>Mon, 23 Jun 2026 22:45:00 +0000</pubDate>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+    <category domain="category" nicename="sports"><![CDATA[Sports]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <category domain="post_tag" nicename="super-eagles"><![CDATA[Super Eagles]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=104</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[Nigeria's Super Eagles are through to the AFCON 2026 final after goalkeeper Stanley Nwabali saved three penalties in a tense shootout against Senegal at the Mohammed V Stadium in Casablanca. The Eagles face Morocco on Saturday.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>Stanley Nwabali was the hero as Nigeria's Super Eagles advanced to the Africa Cup of Nations final with a 4-3 penalty shootout victory over Senegal on Monday night, after a pulsating semi-final finished 1-1 after 120 minutes. The Eagles, ranked seventh in Africa entering the tournament, face hosts Morocco at the Mohammed V Stadium in Casablanca on Saturday evening.</p>
+
+<p>The match was a nervy, physical affair from the first whistle. Victor Osimhen's 23rd-minute goal, a composed finish after a dazzling turn on the penalty spot, gave Nigeria the lead they carried into half-time. Senegal equalised through Sadio Mané's expertly taken free kick on 61 minutes, and neither side could find a winner in regular time or extra time despite a frenetic final 15 minutes that produced three goal-frame strikes.</p>
+
+<h2>Nwabali the Hero</h2>
+
+<p>In the shootout, Nwabali proved impenetrable. He dived the right way to save Bamba Dieng's tame effort in the first round, then produced a stunning one-handed stop to deny Habib Diallo with the score at 3-3. When Kelechi Iheanacho stepped up to convert the winning kick, the Nigerian end of the stadium erupted.</p>
+
+<blockquote><p>"I told the boys before the penalties: trust yourselves, trust your preparation. We have been working on this moment for two years. Tonight it paid off."</p><cite>— Super Eagles Head Coach Finidi George</cite></blockquote>
+
+<p>Osimhen, who has scored five goals in the tournament and won the man-of-the-match award, declined to make predictions about the final. "Morocco at home, in front of their crowd, will be the hardest game of my career," he said. "But we are not here to be comfortable. We are here to win."</p>
+
+<h2>The Road to the Final</h2>
+
+<p>Nigeria's campaign has been characterised by resilience rather than dominance. They scraped through the group stage after a fortuitous 2-2 draw with Guinea, then eliminated Ivory Coast on away goals in the quarter-final after another nervy finish. Critics who called for Finidi's dismissal after the group stage now find themselves eating those words.</p>
+
+<p>The final kicks off at 8pm local time on Saturday and will be broadcast live on NTA, DSTV, and streaming platforms. A public viewing event is being planned at the Teslim Balogun Stadium in Lagos.</p>
+    ]]></content:encoded>
+    <wp:post_id>104</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-23 22:45:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-23 22:45:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[super-eagles-afcon-final-senegal]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Nwabali saved three spot kicks as the Eagles edged a tense shootout. Nigeria face Morocco in Saturday's final.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_breaking]]></wp:meta_key>
+      <wp:meta_value><![CDATA[1]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[204]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 6 — Culture
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Burna Boy, Tems Lead Record-Breaking Nigerian Sweep at the BET Awards</title>
+    <link>http://bellman-ng.local/burna-boy-tems-bet-awards-nigerian-sweep/</link>
+    <pubDate>Sun, 22 Jun 2026 19:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+    <category domain="category" nicename="culture"><![CDATA[Culture]]></category>
+    <category domain="post_tag" nicename="afrobeats"><![CDATA[Afrobeats]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=105</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[Nigerian artists claimed eight awards at the BET Awards ceremony in Los Angeles, the most by any single country in the ceremony's 25-year history. Burna Boy and Tems each won three categories, while Rema and Asake added individual awards in a night that underlined Afrobeats' total conquest of global popular music.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>Nigeria made history at the BET Awards on Sunday night, with artists from the country claiming eight of the 22 competitive categories in what host Taraji P. Henson called "the night Lagos took Los Angeles." Burna Boy won Best International Act for the fourth consecutive year, Best Album for <em>I Told Them</em>, and Best Live Performer. Tems took Best Female Hip Hop/R&amp;B Artist, Best Collaboration for "Midnight" with Drake, and the prestigious Viewer's Choice Award.</p>
+
+<p>Rema won Best New Artist, prompting a thunderous reaction from the Nigerian contingent in the Peacock Theater audience, and Asake claimed Best Gospel/Inspirational Act for his crossover album <em>Mercy</em>. It was the first time a Nigerian artist had won in that category.</p>
+
+<h2>A Cultural Shift Confirmed</h2>
+
+<p>For industry analysts who have tracked Afrobeats' global ascent since Wizkid's "Essence" became a crossover phenomenon in 2021, Sunday's ceremony was less a surprise than a formal confirmation of a shift that had been years in the making. Nigerian streaming numbers on Spotify and Apple Music have grown by 340 percent in non-African markets over the past three years. "We are past the inflection point," said music industry consultant Bayo Adeyemi. "Afrobeats is not a genre that crosses over. It is a genre that has arrived."</p>
+
+<blockquote><p>"I want to thank everyone in Lagos who told me I was wasting my time. You gave me the hunger. This is for Ajegunle, this is for Nigeria, this is for Africa."</p><cite>— Burna Boy, accepting Best Album</cite></blockquote>
+
+<h2>Industry Implications</h2>
+
+<p>The sweep is expected to accelerate investment by major US labels into Nigerian artist development pipelines. Universal Music Group, which holds distribution deals with several of the winning artists, announced a new Lagos-based A&amp;R office in a press release timed to coincide with the ceremony. Sony Music is understood to be in discussions with two mid-tier Nigerian acts, according to sources familiar with the negotiations.</p>
+
+<p>For the Nigerian government's creative industries initiative, the night represented a lobbying opportunity. The Ministry of Arts, Culture and the Creative Economy released a statement noting that "our artists have achieved on their own what billions in promotional spending could not manufacture" and called for urgent reform of music royalty collection infrastructure.</p>
+    ]]></content:encoded>
+    <wp:post_id>105</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-22 19:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-22 19:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[burna-boy-tems-bet-awards-nigerian-sweep]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Eight awards in one night — a record in the ceremony's 25-year history — confirms that Afrobeats has moved from crossover curiosity to global mainstream force.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[205]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 7 — Politics
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Lagos Governor Announces ₦2.4 Trillion Infrastructure Plan Ahead of 2027 Polls</title>
+    <link>http://bellman-ng.local/lagos-governor-infrastructure-plan-2027/</link>
+    <pubDate>Sat, 21 Jun 2026 10:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+    <category domain="category" nicename="politics"><![CDATA[Politics]]></category>
+    <category domain="post_tag" nicename="lagos"><![CDATA[Lagos]]></category>
+    <category domain="post_tag" nicename="elections"><![CDATA[Elections]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=106</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[Lagos State Governor Babajide Sanwo-Olu has unveiled a ₦2.4 trillion infrastructure programme that will fund three new BRT corridors, a second phase of the Blue Line rail extension, and 500 kilometres of rehabilitated roads, with works expected to begin before the 2027 general elections.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>Lagos State Governor Babajide Sanwo-Olu unveiled a ₦2.4 trillion infrastructure programme on Saturday, covering transport, roads, and waterways, that he said would transform daily commuting for the state's estimated 24 million residents. The announcement, made at a press conference at Lagos House in Alausa, comes 18 months before the 2027 general elections and has already drawn accusations of electioneering from opposition parties.</p>
+
+<p>The Eko Mobility Plan, as the governor branded it, centres on three new Bus Rapid Transit corridors — the Badagry Expressway BRT, the Lekki-Epe Corridor, and the Ikorodu-Mile 12 Link — plus a 14-kilometre extension of the Blue Line rail into Badagry. The plan also includes the rehabilitation of 500 kilometres of feeder roads across all 20 local government areas and the expansion of the Lagos Ferry Authority fleet from 22 to 60 vessels.</p>
+
+<h2>Funding and Timeline</h2>
+
+<p>The governor said ₦840 billion would come from the state's Consolidated Revenue Fund over three years, with the remainder structured through a public-private partnership framework and a proposed infrastructure bond issue on the Nigerian Exchange. The state has not yet secured financing commitments for the PPP component, and analysts cautioned that the bond market would require detailed feasibility studies before pricing any offering.</p>
+
+<blockquote><p>"Every Lagosian who spends three hours in traffic loses income, loses productivity, loses quality time with their family. This plan is an economic intervention, not just a transport plan."</p><cite>— Governor Babajide Sanwo-Olu</cite></blockquote>
+
+<h2>Opposition Reaction</h2>
+
+<p>The Labour Party's Lagos gubernatorial coordinator Gbadebo Rhodes-Vivour described the announcement as "a campaign document dressed in government stationery," arguing that similar promises had been made before the 2023 elections without delivery. The APC-controlled House of Assembly welcomed the plan, with Speaker Mojisola Meranda calling it "the most ambitious infrastructure agenda in the state's history."</p>
+    ]]></content:encoded>
+    <wp:post_id>106</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-21 10:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-21 10:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[lagos-governor-infrastructure-plan-2027]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[New BRT corridors, a rail extension, and 500km of road repairs form the centrepiece of an ambitious pre-election infrastructure push.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[206]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 8 — Business
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Dangote Refinery Reaches Full Capacity, Begins Petrol Exports to West Africa</title>
+    <link>http://bellman-ng.local/dangote-refinery-full-capacity-petrol-exports/</link>
+    <pubDate>Fri, 20 Jun 2026 07:30:00 +0000</pubDate>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+    <category domain="category" nicename="business"><![CDATA[Business]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <category domain="post_tag" nicename="economy"><![CDATA[Economy]]></category>
+    <category domain="post_tag" nicename="lagos"><![CDATA[Lagos]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=107</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[The Dangote Petroleum Refinery has achieved its nameplate capacity of 650,000 barrels per day and shipped its first export cargo of premium motor spirit to Ghana and Côte d'Ivoire, marking a pivotal moment in Nigeria's decades-long struggle to move beyond crude oil exports.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>The Dangote Petroleum Refinery in Lekki, Lagos, announced on Friday that it had achieved its full nameplate capacity of 650,000 barrels per day and completed its first export shipment of premium motor spirit, sending 60,000 metric tonnes to buyers in Ghana and Côte d'Ivoire. The milestone arrives three years after the facility's delayed opening and marks what Aliko Dangote called "the beginning of the end of Nigeria's paradox" — a country sitting on vast oil reserves that had for decades imported most of its refined petroleum products.</p>
+
+<p>The refinery, the largest single-train refinery in the world, can process Nigeria's entire domestic crude production and still have spare capacity for imported crudes. At full run, it will produce approximately 53 million litres of petrol per day, well in excess of Nigeria's domestic consumption of around 40 million litres, making export the logical outlet for surplus volumes.</p>
+
+<h2>Domestic Prices Still Under Pressure</h2>
+
+<p>Despite the operational milestone, petrol prices have not fallen as sharply as some consumers had hoped following the refinery's initial ramp-up. Industry analysts point to distribution infrastructure bottlenecks — the pipeline network connecting Lekki to upcountry depots remains incomplete — and to the persistent influence of international crude prices on domestic pump prices under the current deregulated pricing regime.</p>
+
+<blockquote><p>"The refinery works. Now Nigeria must work on the distribution network, the retail infrastructure, and the regulatory framework that will get this fuel from the refinery to the forecourt at a fair price."</p><cite>— Mele Kyari, Group CEO, NNPC Limited</cite></blockquote>
+
+<h2>Regional Implications</h2>
+
+<p>For West Africa, a fully operational Dangote refinery represents a structural shift in the regional fuel market. Several ECOWAS member states currently depend entirely on imported refined products, primarily from European and Middle Eastern refineries. Dangote's export pricing — which The Bellman NG understands is being offered at a 4-6 percent discount to import parity — is expected to attract significant volumes from the region over the coming months.</p>
+    ]]></content:encoded>
+    <wp:post_id>107</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-20 07:30:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-20 07:30:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[dangote-refinery-full-capacity-petrol-exports]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[The world's largest single-train refinery has shipped its first export cargo, but distribution bottlenecks mean domestic pump price relief remains limited.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[207]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 9 — Tech
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Nigeria Launches First Domestically Built Satellite in Partnership with ISRO</title>
+    <link>http://bellman-ng.local/nigeria-domestically-built-satellite-isro/</link>
+    <pubDate>Thu, 19 Jun 2026 14:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[emeka.eze]]></dc:creator>
+    <category domain="category" nicename="tech"><![CDATA[Tech]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <category domain="post_tag" nicename="startups"><![CDATA[Startups]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=108</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[NigeriaSat-3, the first communications satellite with significant components designed and assembled by Nigerian engineers at the National Space Research and Development Agency, was successfully launched from the Satish Dhawan Space Centre in India on Thursday morning.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>Nigeria took a historic step in its space programme on Thursday when NigeriaSat-3 was launched aboard an Indian Space Research Organisation (ISRO) PSLV rocket from the Satish Dhawan Space Centre in Sriharikota, Andhra Pradesh. The satellite, which reached its intended sun-synchronous orbit at 09:47 WAT, carries remote sensing instruments designed to support precision agriculture monitoring, flood mapping, and urban planning across Nigeria and eight other African countries.</p>
+
+<p>What distinguishes NigeriaSat-3 from its predecessors — NigeriaSat-1 and NigeriaSat-2, which were built entirely by Surrey Satellite Technology in the United Kingdom — is that 60 percent of its components, including its solar panels and attitude control system, were designed and assembled at the National Space Research and Development Agency facility in Abuja. The remaining 40 percent was supplied under a technology transfer agreement with ISRO.</p>
+
+<h2>A Decade of Capacity Building</h2>
+
+<p>The satellite's successful launch is the culmination of a 12-year programme to develop domestic space engineering capability. NASRDA Director-General Engr. Seun Lawal said the organisation had trained 340 Nigerian engineers in satellite design and systems integration over the past decade, many of them at ISRO facilities in Bangalore and Thiruvananthapuram. "We are not yet building rockets," he acknowledged. "But we are building satellites. The next step is building the rockets."</p>
+
+<blockquote><p>"NigeriaSat-3 is proof that when Africa decides to be a maker rather than a buyer, it can compete with anyone on the planet."</p><cite>— Minister of Innovation, Science and Technology, Dr. Uche Nnaji</cite></blockquote>
+
+<h2>Commercial Applications</h2>
+
+<p>NASRDA has already signed data-sharing agreements with Nigeria's Ministry of Agriculture and five state governments, who will use the satellite's imagery to track crop health and monitor irrigation infrastructure. The agency is also in discussions with Côte d'Ivoire, Ghana, and Rwanda about selling commercial access to the satellite's data feed, which would represent the first time Nigeria had generated export revenue from a space asset.</p>
+    ]]></content:encoded>
+    <wp:post_id>108</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-19 14:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-19 14:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[nigeria-domestically-built-satellite-isro]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[NigeriaSat-3, 60 percent assembled by Nigerian engineers in Abuja, enters orbit — a milestone for a space programme that has spent a decade building human capacity.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[208]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 10 — World
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Niger Delta Communities Win Landmark UK Court Ruling Against Shell Subsidiary</title>
+    <link>http://bellman-ng.local/niger-delta-shell-uk-court-ruling/</link>
+    <pubDate>Wed, 18 Jun 2026 16:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+    <category domain="category" nicename="world"><![CDATA[World]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <category domain="post_tag" nicename="climate"><![CDATA[Climate]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=109</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[The UK Supreme Court has ruled that Shell Petroleum Development Company of Nigeria Ltd can be held liable in English courts for oil spill damage caused by its Nigerian subsidiary, in a landmark judgment that could expose the company to billions of pounds in compensation claims from affected communities.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>The United Kingdom Supreme Court delivered a landmark ruling on Wednesday, holding that Shell's UK-headquartered parent company can be sued in English courts for environmental damage caused by its Nigerian subsidiary, the Shell Petroleum Development Company of Nigeria. The decision — reached by a four-to-one majority — overturns a Court of Appeal ruling and opens the door to compensation claims from approximately 13,000 residents of the Ogoni and Ejama-Ebubu communities who allege their farmland and fisheries were devastated by oil spills spanning four decades.</p>
+
+<p>The ruling does not determine liability; it determines only that English courts have jurisdiction to hear the case. But it is widely regarded as the more consequential hurdle, and legal observers say it sets a precedent that could be applied to any British-headquartered multinational whose overseas subsidiary causes environmental harm.</p>
+
+<h2>Community Response</h2>
+
+<p>In the Ogoni village of K-Dere, where oil fouled rice paddies and creeks remain visibly polluted nearly 30 years after the Saro-Wiwa protests that brought global attention to the region, community elder Moses Tamuno said the ruling felt like "the beginning of a longer journey, not the destination." He told The Bellman NG by phone: "We have been patient for fifty years. We can be patient a little longer. But the door is now open, and we intend to walk through it."</p>
+
+<blockquote><p>"Today's judgment confirms that powerful corporations cannot use subsidiary structures to evade accountability for catastrophic environmental harm. The victims of Niger Delta spills deserve their day in court."</p><cite>— Leigh Day solicitor Martyn Day, representing the communities</cite></blockquote>
+
+<h2>Shell's Response and What Comes Next</h2>
+
+<p>Shell expressed disappointment with the ruling and said it would "review the judgment carefully." The company has consistently argued that the spills in question were caused by third-party sabotage and crude theft rather than operational negligence, a position that the communities' legal team disputes. The case will now return to the High Court for a full liability hearing, a process expected to take several years.</p>
+    ]]></content:encoded>
+    <wp:post_id>109</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-18 16:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-18 16:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[niger-delta-shell-uk-court-ruling]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A 4-1 Supreme Court majority rules English courts can hear spill claims from 13,000 Nigerian residents — a precedent-setting moment for corporate accountability.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[209]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 11 — Sports
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>Tobi Amusan Breaks 100m Hurdles World Record at Diamond League Lagos</title>
+    <link>http://bellman-ng.local/tobi-amusan-100m-hurdles-world-record-lagos/</link>
+    <pubDate>Tue, 17 Jun 2026 20:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[adaeze.okonkwo]]></dc:creator>
+    <category domain="category" nicename="sports"><![CDATA[Sports]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <category domain="post_tag" nicename="lagos"><![CDATA[Lagos]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=110</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[Tobi Amusan shattered her own 100 metres hurdles world record at the Diamond League Lagos meeting, clocking 12.26 seconds to become the first woman in history to run the distance in under 12.30 seconds. The crowd at Mobolaji Johnson Arena erupted as the result flashed on the scoreboard.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>Tobi Amusan did not just win the 100 metres hurdles at the Diamond League Lagos meeting on Tuesday evening. She rewrote the record books, clocking a wind-legal 12.26 seconds to shatter her own world record of 12.28 set at the World Championships in Eugene three years ago. It is the first time in history a woman has cleared the distance in under 12.30 seconds, and she did it in front of a delirious home crowd at the Mobolaji Johnson Arena.</p>
+
+<p>The conditions were perfect: a mild Harmattan breeze of 0.9 metres per second and a newly resurfaced track commissioned specifically for the Lagos Diamond League, the first time the continent's most prestigious athletic meeting had been held in Nigeria's commercial capital. Amusan moved fluidly through the ten barriers, her technique tight and efficient, and crossed the line three metres clear of American world champion Nia Ali in second place.</p>
+
+<h2>A Record Without Controversy This Time</h2>
+
+<p>Amusan's previous world record, set in Eugene in 2022, was momentarily questioned on procedural grounds before being ratified. This time, World Athletics confirmed the mark within minutes of the race, with the head technical delegate describing the conditions, timing system, and doping control procedures as all fully compliant.</p>
+
+<blockquote><p>"I knew from the third hurdle that it was going to be special. I just told myself: stay low, stay rhythmic, trust the work you have done. Everything else takes care of itself."</p><cite>— Tobi Amusan, post-race interview</cite></blockquote>
+
+<h2>Lagos as an Athletics Destination</h2>
+
+<p>The Lagos Diamond League, which was awarded to Nigeria after three years of lobbying by Athletics Federation of Nigeria president Tonobok Okowa, attracted 38,000 spectators over two days — a record for a Diamond League meeting on the African continent. Several athletes praised the track conditions, the organisation, and the crowd atmosphere, with American pole vaulter Sandi Morris calling it "the best atmosphere of any meeting I have ever competed at."</p>
+    ]]></content:encoded>
+    <wp:post_id>110</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-17 20:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-17 20:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[tobi-amusan-world-record-lagos]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Amusan's 12.26 makes her the first woman to break 12.30 in the 100m hurdles — and she did it on home soil, in front of 38,000 fans.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[210]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <!-- ═══════════════════════════════════════════════
+       POST 12 — Culture
+  ═══════════════════════════════════════════════ -->
+  <item>
+    <title>The New Lagos: How a Generation of Architects Is Reimagining the Megacity's Skyline</title>
+    <link>http://bellman-ng.local/new-lagos-architects-reimagining-skyline/</link>
+    <pubDate>Mon, 16 Jun 2026 11:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[fatima.alhassan]]></dc:creator>
+    <category domain="category" nicename="culture"><![CDATA[Culture]]></category>
+    <category domain="post_tag" nicename="lagos"><![CDATA[Lagos]]></category>
+    <category domain="post_tag" nicename="nigeria"><![CDATA[Nigeria]]></category>
+    <guid isPermaLink="false">http://bellman-ng.local/?p=111</guid>
+    <description></description>
+    <excerpt:encoded><![CDATA[A new cohort of Nigerian architects — many trained abroad and returned — is building structures that draw on Yoruba spatial traditions, tropical climatic logic, and global modernism to produce buildings unlike anything seen in Africa before. We spent a week visiting six of the most ambitious projects under construction in Lagos today.]]></excerpt:encoded>
+    <content:encoded><![CDATA[
+<p>The building at 14B Akin Adesola Street in Victoria Island does not look like other office towers in Lagos. Its facade is a grid of terracotta brise-soleil fins — each individually angled to channel prevailing sea breezes into the building's interior and reduce air conditioning loads by an estimated 40 percent. Designed by Oluwafemi Adeyemi of Studio Akọ, it is one of six ambitious buildings currently under construction in Lagos that signal a break with the glass-and-concrete aesthetic that has defined the city's commercial architecture for three decades.</p>
+
+<p>"We are done apologising for being tropical and being African," says Adeyemi, 34, who trained at the Architectural Association in London and returned to Lagos in 2021. "The brise-soleil is not a style choice. It is the correct response to this latitude, this humidity, this sun. And it looks extraordinary while it does its job."</p>
+
+<h2>A Generation Returns</h2>
+
+<p>Adeyemi is part of a loosely affiliated cohort of Nigerian architects — mostly in their thirties, many trained in London, Rotterdam, or New York — who have returned to Lagos in the past five years to establish practices. What distinguishes them from predecessors is not only a higher level of technical training but a conscious engagement with both global contemporary architecture and Nigerian spatial traditions.</p>
+
+<p>Amaka Obiora of Obiora+Partners, whose community library in Surulere has become one of the most photographed buildings in Lagos since its completion last year, speaks of growing up drawing floor plans of compounds — the multi-household residential ensembles that organise space in traditional Yoruba towns. "The compound is a machine for community. It has a courtyard, it has porosity, it has gradient from public to private. These are not nostalgic ideas; they are intelligent ideas."</p>
+
+<blockquote><p>"Lagos has been building for other people's climates, other people's cultures for too long. We are not correcting that — we are moving past it."</p><cite>— Amaka Obiora, architect and founder, Obiora+Partners</cite></blockquote>
+
+<h2>The Constraints</h2>
+
+<p>Building ambitiously in Lagos comes with formidable obstacles. The planning system is fragmented across three tiers of government, with building permits often requiring sign-off from as many as seven different agencies. Materials logistics are routinely disrupted by the city's infrastructure problems. And finding skilled contractors to execute complex facade systems or bespoke structural details can require months of searching and training.</p>
+
+<p>"We spend 30 percent of our time on design and 70 percent managing the system," says Seun Adebayo of Landform Studio, whose mixed-use development in Yaba has been under construction for four years. "But that ratio is improving. Every project we complete makes the next one slightly easier."</p>
+    ]]></content:encoded>
+    <wp:post_id>111</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-16 11:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-16 11:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[new-lagos-architects-reimagining-skyline]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[bellman_deck]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Drawing on Yoruba spatial logic and tropical climate science, a new generation of returning architects is building Lagos structures that could only exist here.]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+      <wp:meta_value><![CDATA[211]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+</channel>
+</rss>

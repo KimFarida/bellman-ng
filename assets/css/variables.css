@@ -1,0 +1,195 @@
+:root {
+  /* Colors */
+  --color-navy:       #0d1b2a;
+  --color-navy-light: #1a2f45;
+  --color-red:        #c1121f;
+  --color-red-dark:   #a00e19;
+  --color-bg:         #f8f7f4;
+  --color-bg-alt:     #f0eeea;
+  --color-white:      #ffffff;
+  --color-text:       #1c1c1c;
+  --color-text-light: #3d3d3d;
+  --color-meta:       #6b7280;
+  --color-border:     #e2e0db;
+  --color-border-dark:#ccc9c2;
+
+  /* Typography */
+  --font-serif:      'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body:       'Lora', Georgia, serif;
+  --font-sans:       'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type scale (major third: 1.25) */
+  --text-xs:   0.64rem;   /* 10px */
+  --text-sm:   0.8rem;    /* 12.8px */
+  --text-base: 1rem;      /* 16px */
+  --text-md:   1.125rem;  /* 18px */
+  --text-lg:   1.25rem;   /* 20px */
+  --text-xl:   1.563rem;  /* 25px */
+  --text-2xl:  1.953rem;  /* 31px */
+  --text-3xl:  2.441rem;  /* 39px */
+  --text-4xl:  3.052rem;  /* 48px */
+  --text-5xl:  3.815rem;  /* 61px */
+
+  /* Spacing */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Layout */
+  --container-max:     1200px;
+  --container-narrow:  680px;   /* article reading width */
+  --container-padding: var(--space-6);
+  --sidebar-width:     300px;
+  --gap:               var(--space-8);
+
+  /* Borders & radius */
+  --radius-sm:  2px;
+  --radius:     4px;
+  --radius-lg:  8px;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.08);
+  --shadow:     0 2px 8px rgba(0,0,0,.10);
+  --shadow-lg:  0 4px 20px rgba(0,0,0,.12);
+
+  /* Transitions */
+  --transition: 0.2s ease;
+
+  /* Z-index layers */
+  --z-base:    1;
+  --z-sticky:  100;
+  --z-nav:     200;
+  --z-overlay: 300;
+  --z-ticker:  400;
+}
+
+/* ── Dark mode overrides ──────────────────────────────── */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg:         #0f1e2e;
+  --color-bg-alt:     #1a2f45;
+  --color-white:      #162534;
+  --color-text:       #e8e6e1;
+  --color-text-light: #b0aaa0;
+  --color-meta:       #8a8680;
+  --color-border:     #2a3f55;
+  --color-border-dark:#3a5068;
+}
+
+/* Elements that use --color-navy as text must flip to light in dark mode */
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] .article-header__title,
+[data-theme="dark"] .article-header__author-name,
+[data-theme="dark"] .card__title,
+[data-theme="dark"] .card__title a,
+[data-theme="dark"] .author-bio__name,
+[data-theme="dark"] .author-bio__name a,
+[data-theme="dark"] .trending-list__title,
+[data-theme="dark"] .widget__title,
+[data-theme="dark"] .search-header__query,
+[data-theme="dark"] .sticky-article-bar__title,
+[data-theme="dark"] .sticky-article-bar,
+[data-theme="dark"] .related-articles__heading,
+[data-theme="dark"] .live-blog-entry__title,
+[data-theme="dark"] .author-bio__label,
+[data-theme="dark"] .category-banner__name {
+  color: var(--color-text);
+}
+
+/*
+ * Dark mode contrast fixes
+ * --color-white is remapped to a dark surface (#162534) so cards/panels go dark.
+ * Any element using color: var(--color-white) for TEXT on a navy/red/dark
+ * background must be pinned back to true white here.
+ */
+
+/* Buttons: text on navy or red backgrounds */
+[data-theme="dark"] .newsletter-block__submit,
+[data-theme="dark"] .comment-form .submit,
+[data-theme="dark"] .bellman-search-form__submit,
+[data-theme="dark"] .share-btn:hover,
+[data-theme="dark"] .audio-reader-btn:hover,
+[data-theme="dark"] .audio-reader-btn.is-playing,
+[data-theme="dark"] .nav-links .page-numbers:hover,
+[data-theme="dark"] .nav-links .page-numbers.current {
+  color: #ffffff;
+}
+
+/* Badges on red backgrounds */
+[data-theme="dark"] .badge-live {
+  color: #ffffff;
+}
+
+/* Featured card — dark overlay, text must stay white */
+[data-theme="dark"] .featured-card__title,
+[data-theme="dark"] .featured-card__title a,
+[data-theme="dark"] .featured-card__deck,
+[data-theme="dark"] .featured-card__category .category-pill {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Newsletter block sits on navy — keep its inner text white */
+[data-theme="dark"] .newsletter-block__heading,
+[data-theme="dark"] .newsletter-block__input,
+[data-theme="dark"] .newsletter-block__subtext {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Footer nav headings sit on navy footer */
+[data-theme="dark"] .footer-nav__heading {
+  color: #ffffff;
+}
+
+/* Logo — flip navy fills to white in dark mode */
+[data-theme="dark"] .site-logo text {
+  fill: #ffffff;
+}
+
+[data-theme="dark"] .site-logo rect {
+  fill: var(--color-red);
+}
+
+/* Masthead background */
+[data-theme="dark"] .site-masthead {
+  background: var(--color-white);
+  border-bottom-color: var(--color-border);
+}
+
+/* Search form */
+[data-theme="dark"] #site-search {
+  background: var(--color-white);
+  border-top-color: var(--color-border);
+}
+
+[data-theme="dark"] .bellman-search-form__input {
+  background: var(--color-bg);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+/* Masthead icon buttons — navy color becomes invisible on dark surface */
+[data-theme="dark"] .theme-toggle,
+[data-theme="dark"] .search-toggle {
+  color: var(--color-text);
+}
+
+/* Nav drawer text — brighter against dark navy background */
+[data-theme="dark"] .nav-drawer__list a {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="dark"] .nav-drawer__label {
+  color: rgba(255, 255, 255, 0.5);
+}
